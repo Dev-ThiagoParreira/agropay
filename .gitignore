@@ -51,6 +51,9 @@ TestResults/
 *.coverage
 *.coveragexml
 
+## Local teaching plan (not pushed)
+PLANO-AGROPAY.md
+
 ## Others
 *.cache
 *.tmp
